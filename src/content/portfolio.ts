@@ -299,6 +299,18 @@ export const PORTFOLIO: Project[] = [
       "A full professional website for a professional business services company partnered with Polish corporations, showcasing their business profile and services.",
     tags: ["Website", "Professional Services"],
   },
+  {
+    id: "primecell",
+    name: "PrimeCell",
+    url: "https://www.primecellph.com",
+    category: "Health & Beauty E-commerce Platform",
+    tier: "system",
+    status: "live",
+    viewable: true,
+    description:
+      "A full e-commerce platform for a local health and beauty medical brand, with cart and checkout, manual payment verification, and an admin panel to manage products and orders.",
+    tags: ["E-commerce", "Payments", "Admin Panel"],
+  },
 ];
 
 export const PORTFOLIO_BY_ID: Record<string, Project> = Object.fromEntries(
