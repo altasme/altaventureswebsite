@@ -1,12 +1,9 @@
 # Private/transactional pages: keep them out of search even when served as the SPA shell.
-/proposal/*
-  X-Robots-Tag: noindex, nofollow
-/agreement/*
-  X-Robots-Tag: noindex, nofollow
-/questions/*
-  X-Robots-Tag: noindex, nofollow
-/mailbox-request/*
-  X-Robots-Tag: noindex, nofollow
+# /proposal/*, /agreement/*, /questions/*, /mailbox-request/* aren't listed
+# here: they're served by catch-all Pages Functions (functions/_lib/
+# spaShell.ts), which set the same X-Robots-Tag header directly in code --
+# a more reliable guarantee than a wildcard _headers rule for routes a
+# Function already handles.
 /WSA-free
   X-Robots-Tag: noindex, nofollow
 /WSA-pro

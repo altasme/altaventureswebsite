@@ -1,7 +1,12 @@
-# Client-fetched pages whose slug is resolved in the browser: serve the SPA shell.
-# Every other public route is prerendered to its own HTML file, and any unknown URL
-# now falls through to /404.html with a real 404 status (no catch-all rewrite).
-/proposal/*   /index.html  200
-/agreement/*  /index.html  200
-/questions/*  /index.html  200
-/mailbox-request/*  /index.html  200
+# Client-fetched pages whose slug is resolved in the browser (/proposal,
+# /agreement, /questions, /mailbox-request) are served by their own
+# catch-all Pages Functions (functions/proposal/[[path]].ts etc.), not by a
+# rewrite rule here. A wildcard-to-/index.html rewrite looked right but
+# wasn't reliable in production: Cloudflare's own redirect-rule parser
+# flags it as a possible infinite loop and silently drops it, and _redirects
+# rules are never applied to a request a Pages Function already handled
+# anyway -- see functions/_lib/spaShell.ts for the full writeup.
+#
+# Every other public route is prerendered to its own HTML file, and any
+# unknown URL falls through to /404.html with a real 404 status (no
+# catch-all rewrite).
