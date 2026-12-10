@@ -228,6 +228,11 @@ export const SELECTED_WORK = {
   // list (/limitedoffer's OFFER_PORTFOLIO, /foryourbusiness's
   // FYB_PORTFOLIO, /b2b's B2B_PORTFOLIO all still reference them) -- this
   // order list is the only thing that changed.
+  // Updated [2026-12-07]: Vocalyze Lounge replaced in place by PrimeCell
+  // (`primecell`), per the operator's direct instruction. Same scoping as
+  // every prior round: `vocalyze` stays untouched in canonical
+  // content/portfolio.ts and on every other page's own curated list -- this
+  // order list is the only thing that changed.
   order: [
     "leanandfit",
     "aurielle",
@@ -243,7 +248,7 @@ export const SELECTED_WORK = {
     "k360",
     "camsnap",
     "brightplan",
-    "vocalyze",
+    "primecell",
     "altamotors",
   ],
 } as const;
