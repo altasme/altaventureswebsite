@@ -311,6 +311,54 @@ export const PORTFOLIO: Project[] = [
       "A full e-commerce platform for a local health and beauty medical brand, with cart and checkout, manual payment verification, and an admin panel to manage products and orders.",
     tags: ["E-commerce", "Payments", "Admin Panel"],
   },
+  {
+    id: "brownmoon",
+    name: "Brownmoon Corporation",
+    url: "https://www.brownmooncorporation.com",
+    category: "Corporate Website & Admin Panel",
+    tier: "system",
+    status: "live",
+    viewable: true,
+    description:
+      "A professional corporate website for a Taguig-based construction and services company, built with a full website and an admin panel to fully manage the website.",
+    tags: ["Website", "Admin Panel", "Corporate"],
+  },
+  {
+    id: "fppi",
+    name: "Fashion Photographers of the Philippines Inc.",
+    url: "https://www.fppiofficial.com",
+    category: "Fashion Photography Organization Website",
+    tier: "system",
+    status: "live",
+    viewable: true,
+    description:
+      "A full website and admin panel build for one of the biggest and most prestigious fashion photography organizations in the Philippines.",
+    tags: ["Website", "Admin Panel"],
+  },
+  {
+    id: "rc-realty-connect",
+    name: "RC Realty Connect",
+    url: "https://www.rcrealtyconnect.com",
+    category: "Real Estate Lead Capture Website",
+    tier: "site",
+    status: "live",
+    viewable: true,
+    description:
+      "A real estate website focused on lead capture and project showcase for RC Realty Connect, under one of the biggest developers in the Philippines.",
+    tags: ["Website", "Real Estate", "Lead Capture"],
+  },
+  {
+    id: "ahmcs",
+    name: "AHMCS Training Center",
+    url: "https://www.ahmcstrainingcenter.com",
+    category: "Life Support Training Center Website & Email Services",
+    tier: "system",
+    status: "live",
+    viewable: true,
+    description:
+      "A full website and admin panel build with email services for a life support training center with multiple branches nationwide.",
+    tags: ["Website", "Admin Panel", "Email Services"],
+  },
 ];
 
 export const PORTFOLIO_BY_ID: Record<string, Project> = Object.fromEntries(

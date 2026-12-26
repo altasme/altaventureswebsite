@@ -233,7 +233,18 @@ export const SELECTED_WORK = {
   // every prior round: `vocalyze` stays untouched in canonical
   // content/portfolio.ts and on every other page's own curated list -- this
   // order list is the only thing that changed.
+  // Updated [2026-12-26]: Fashion Photographers of the Philippines Inc.
+  // (`fppi`) and AHMCS Training Center (`ahmcs`) added -- FPPI leads the
+  // grid (before leanandfit), AHMCS closes it (after altamotors), per the
+  // operator's direct instruction. Batumi Sales Partner swapped in place
+  // for RC Realty Connect (`rc-realty-connect`) and Ascend Volleyball Camp
+  // swapped in place for Brownmoon Corporation (`brownmoon`) -- same
+  // scoping as every prior round: `batumi-sales-partner`/
+  // `ascend-volleyball` stay untouched in canonical content/portfolio.ts
+  // and on every other page's own curated list -- this order list is the
+  // only thing that changed.
   order: [
+    "fppi",
     "leanandfit",
     "aurielle",
     "ats",
@@ -242,14 +253,15 @@ export const SELECTED_WORK = {
     "imago-productions",
     "dmhr",
     "alfiescardeals",
-    "batumi-sales-partner",
-    "ascend-volleyball",
+    "rc-realty-connect",
+    "brownmoon",
     "apleco",
     "k360",
     "camsnap",
     "brightplan",
     "primecell",
     "altamotors",
+    "ahmcs",
   ],
 } as const;
 
