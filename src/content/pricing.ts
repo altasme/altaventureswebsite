@@ -306,8 +306,8 @@ export const ADDON_CATEGORIES: AddonCategory[] = [
         description: "Automated payment notifications, order confirmations, and acknowledgement emails for your business and its customers.",
         tiers: [
           {
-            volume: "Up to 1,500 emails/month",
-            price: "₱1,499/year",
+            volume: "Up to 3,000 emails/month",
+            price: "₱1,500/year",
             note: "Ideal for businesses that need automated payment notifications, order confirmations, and acknowledgement emails for both the business and its customers.",
           },
           {
