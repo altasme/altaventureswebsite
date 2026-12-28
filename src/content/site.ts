@@ -52,6 +52,43 @@ export const TRUST_SIGNALS = {
   ],
 } as const;
 
+// [2026-12-28] A continuous logo strip directly below TrustSignals, per the
+// operator's own supplied batch of real client logos (not stock/placeholder
+// marks). Each entry is a pre-processed PNG in public/images/logos/ -- every
+// source screenshot had its own flat background recolored to a single
+// consistent card tone (brand-navy-deep for logos designed on a dark
+// backdrop, white for logos designed on light) and cropped to a uniform
+// card height, so the strip reads as one coherent component rather than a
+// grab-bag of mismatched screenshots. `name` is real company names, used as
+// alt text. This list is independent of SELECTED_WORK.order (§52.3) and the
+// per-funnel portfolio curations -- a logo strip's job (broad, recognizable
+// "who we've worked with" proof) is different from a project showcase grid,
+// so it isn't required to match any of them 1:1.
+export const LOGO_STRIP = {
+  heading: "Trusted by businesses across industries",
+  logos: [
+    { id: "dmhr", name: "D.M HR Consultancy" },
+    { id: "ats", name: "Armenian Thoracic Association" },
+    { id: "amr-bookkeeping", name: "AMR Bookkeeping & Accounting Support" },
+    { id: "fppi", name: "Fashion Photographers of the Philippines, Incorporated" },
+    { id: "imago-productions", name: "Imago Productions" },
+    { id: "alfiescardeals", name: "AlfiesCarDeals.com" },
+    { id: "brownmoon", name: "Brown Moon Corporation" },
+    { id: "apleco", name: "Apleco Development and Builders, Inc." },
+    { id: "k360", name: "Kajco International Business Solutions OPC" },
+    { id: "brightplan", name: "BrightPlan Solutions" },
+    { id: "primecell", name: "PrimeCell" },
+    { id: "ahmcs", name: "AHMCS Training Center" },
+    { id: "aulea", name: "Aulea Skin Essentials" },
+    { id: "pocketg7iii", name: "Pocket G7iii Camera Rental" },
+    { id: "ascend-volleyball", name: "Ascend Volleyball Camp" },
+    { id: "adrayan-law", name: "Atty. Omar Q. Adrayan Law Office" },
+    { id: "leanandfit", name: "Lean and Fit PH" },
+    { id: "pccp", name: "PCCP" },
+    { id: "aurielle", name: "Aurielle Paris Atelier" },
+  ],
+} as const;
+
 export const HERO = {
   headline: "Get a Website That Helps Your Business Grow.",
   sub: "We build professional websites, booking systems, and business tools that make it easier for customers to find you, trust you, and do business with you.",

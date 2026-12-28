@@ -61,6 +61,35 @@
   }
 }
 
+/* [2026-12-28] Continuous logo-strip marquee (LogoStrip.tsx). The track
+   renders the logo list twice back to back and scrolls exactly -50% (one
+   full copy's width), so the loop point is invisible. motion-safe: isn't
+   usable here since this is a continuous animation rather than a one-shot
+   entrance, so prefers-reduced-motion is handled with a plain media query
+   instead, matching the same "no animation at all" accessible-by-default
+   behavior Reveal.tsx and the other keyframes above already use. Hover
+   pausing is scoped to this one class pair rather than fought into an
+   arbitrary Tailwind group-hover value. */
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.logo-marquee-track {
+  animation: marqueeScroll 42s linear infinite;
+}
+.logo-marquee:hover .logo-marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee-track {
+    animation: none;
+  }
+}
+
 /* A faint fractal-noise texture for dark sections (Hero, WhyAltaventures,
    FinalCTA) -- the kind of matte "grain" high-end agency/SaaS sites use so
    a flat dark-navy block reads as deliberately textured rather than a
