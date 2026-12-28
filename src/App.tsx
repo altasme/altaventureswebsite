@@ -9,6 +9,7 @@ import StickyMobileCTA from "./components/layout/StickyMobileCTA";
 
 import Hero from "./components/sections/Hero";
 import TrustSignals from "./components/sections/TrustSignals";
+import LogoStrip from "./components/sections/LogoStrip";
 import ProblemSection from "./components/sections/ProblemSection";
 import ServicesSection from "./components/sections/ServicesSection";
 import SelectedWork from "./components/sections/SelectedWork";
@@ -51,6 +52,7 @@ function PageContent() {
       <main className="pb-16 md:pb-0">
         <Hero />
         <TrustSignals />
+        <LogoStrip />
         <ProblemSection />
         <ServicesSection />
         <SelectedWork />
