@@ -12,7 +12,7 @@ export default function WhoWeBuildFor() {
       <div className="relative">
         <DecorativeShapes variant={1} />
         <Reveal>
-          <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
+          <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
             {WHO_WE_BUILD_FOR.headline}
           </h2>
         </Reveal>
@@ -28,7 +28,7 @@ export default function WhoWeBuildFor() {
                   </span>
                   <div>
                     <h3 className="text-base font-semibold text-ink">{item.title}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-ink/65">{item.copy}</p>
+                    <p className="mt-1.5 text-pretty text-sm leading-relaxed text-ink/65">{item.copy}</p>
                   </div>
                 </div>
               </Reveal>

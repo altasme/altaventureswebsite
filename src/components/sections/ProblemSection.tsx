@@ -16,7 +16,7 @@ export default function ProblemSection() {
       <div className="relative">
         <DecorativeShapes variant={3} />
         <Reveal>
-          <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
+          <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
             {PROBLEMS.headline}
           </h2>
           {PROBLEMS.intro.map((line) => (
@@ -59,8 +59,8 @@ export default function ProblemSection() {
         </div>
 
         <Reveal className="mt-10 max-w-xl">
-          <p className="text-base font-semibold text-ink">{PROBLEMS.closing.lead}</p>
-          <p className="mt-1 text-base text-ink/65">{PROBLEMS.closing.body}</p>
+          <p className="text-pretty text-base font-semibold text-ink">{PROBLEMS.closing.lead}</p>
+          <p className="mt-1 text-pretty text-base text-ink/65">{PROBLEMS.closing.body}</p>
           <div className="mt-6">
             <CTAButton
               label={PROBLEMS.cta}

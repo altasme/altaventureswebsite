@@ -7,46 +7,55 @@ import DecorativeShapes from "../fyb/DecorativeShapes";
 
 const ICONS = [Globe, CalendarCheck, LayoutDashboard, ShoppingCart, Workflow];
 
+// [2026-12-28] Rebuilt from a uniform 3-col icon-card grid (nearly identical
+// to WhyAltaventures' own icon+h3+p pattern elsewhere on this page) into a
+// full-width numbered row list, closer to how a real consultancy presents a
+// services menu -- structurally distinct rather than another instance of
+// the same card-grid atom repeated down the page.
 export default function ServicesSection() {
   return (
     <Section id="services" tone="light">
       <div className="relative">
         <DecorativeShapes variant={1} />
         <Reveal>
-          <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
+          <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
             {SERVICES.headline}
           </h2>
-          <p className="mt-4 max-w-2xl text-base text-ink/65">{SERVICES.sub}</p>
+          <p className="mt-4 max-w-2xl text-pretty text-base text-ink/65">{SERVICES.sub}</p>
         </Reveal>
 
-        {/* [2026-10-15] Capability bullets, per-card CTAs, and the
-            digitalization item's extra intro paragraph were dropped per
-            the operator's request to shorten this section so visitors
-            reach Portfolio faster -- each card is now just an icon, a
-            name, and one outcome sentence. Moved to a 3-column grid (was
-            2) so the same 5 cards resolve in two shorter rows instead of
-            three, and the icon chip is bigger since it now carries more
-            of the card's visual weight with the bullets gone. */}
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 divide-y divide-ink/10 border-y border-ink/10">
           {SERVICES.items.map((service, i) => {
             const Icon = ICONS[i];
 
             return (
-              <Reveal key={service.id} delayMs={i * 80}>
+              <Reveal key={service.id} delayMs={i * 60}>
                 <div
                   onMouseEnter={() => track("service_interaction", { service: service.id })}
-                  className="flex h-full flex-col rounded-2xl border border-ink/8 p-6 transition duration-200 hover:-translate-y-1 hover:border-brand-blue/30 hover:shadow-lg"
+                  className="group flex items-start gap-5 py-6 transition duration-200 sm:items-center sm:gap-7 sm:py-7"
                 >
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-blue/10 text-brand-blue">
-                      <Icon className="h-6 w-6" aria-hidden="true" />
-                    </span>
-                    <span aria-hidden="true" className="text-xl font-extrabold text-brand-blue/75">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
+                  {/* text-brand-blue/75 matches HowItWorks' own already-
+                      audited decorative numeral value: a lighter opacity
+                      here measured 1.3:1, the same contrast failure that
+                      component's numerals hit once before (aria-hidden
+                      exempts it from the accessibility tree, not from the
+                      WCAG contrast requirement that protects sighted
+                      low-vision visitors). */}
+                  <span
+                    aria-hidden="true"
+                    className="hidden shrink-0 text-3xl font-extrabold tabular-nums text-brand-blue/75 transition duration-200 group-hover:text-brand-blue sm:block"
+                  >
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-blue/10 text-brand-blue">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <h3 className="text-lg font-bold text-ink sm:text-xl">{service.name}</h3>
+                    <p className="mt-1 text-pretty text-sm font-medium leading-snug text-ink/70 sm:text-base">
+                      {service.outcome}
+                    </p>
                   </div>
-                  <h3 className="mt-4 text-xl font-bold text-ink">{service.name}</h3>
-                  <p className="mt-2 text-sm font-semibold leading-snug text-ink/80">{service.outcome}</p>
                 </div>
               </Reveal>
             );

@@ -44,10 +44,10 @@ export default function Testimonials({ tone = "light" }: { tone?: "light" | "alt
   return (
     <Section tone={tone}>
       <Reveal>
-        <h2 className={`max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl ${text.headline}`}>
+        <h2 className={`max-w-2xl text-balance text-3xl font-bold tracking-tight sm:text-4xl ${text.headline}`}>
           {TESTIMONIALS.headline}
         </h2>
-        <p className={`mt-4 max-w-2xl text-base ${text.sub}`}>{TESTIMONIALS.sub}</p>
+        <p className={`mt-4 max-w-2xl text-pretty text-base ${text.sub}`}>{TESTIMONIALS.sub}</p>
       </Reveal>
 
       {hasItems ? (

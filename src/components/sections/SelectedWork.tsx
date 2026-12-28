@@ -23,10 +23,10 @@ export default function SelectedWork() {
   return (
     <Section id="work" tone="alt">
       <Reveal>
-        <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
+        <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
           {SELECTED_WORK.headline}
         </h2>
-        <p className="mt-4 max-w-2xl text-base text-ink/65">{SELECTED_WORK.sub}</p>
+        <p className="mt-4 max-w-2xl text-pretty text-base text-ink/65">{SELECTED_WORK.sub}</p>
       </Reveal>
 
       <div className="mt-10 grid gap-6 sm:grid-cols-2">
@@ -60,10 +60,10 @@ export default function SelectedWork() {
 
               <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-center gap-2">
-                  <p className="text-xs font-semibold tracking-wide text-brand-blue">{project.category}</p>
+                  <p className="text-pretty text-xs font-semibold tracking-wide text-brand-blue">{project.category}</p>
                 </div>
-                <h3 className="mt-1 text-lg font-bold text-ink">{project.name}</h3>
-                <p className="mt-2 flex-1 text-sm text-ink/60">{project.description}</p>
+                <h3 className="mt-1 text-balance text-lg font-bold text-ink">{project.name}</h3>
+                <p className="mt-2 flex-1 text-pretty text-sm text-ink/60">{project.description}</p>
 
                 <div className="mt-4 flex flex-wrap gap-2">
                   {!project.tags.includes(TIER_LABEL[project.tier]) && <Tag>{TIER_LABEL[project.tier]}</Tag>}

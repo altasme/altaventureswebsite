@@ -9,7 +9,7 @@ export default function FAQ() {
   return (
     <Section tone="light">
       <Reveal>
-      <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
+      <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
         {FAQ_CONTENT.headline}
       </h2>
 
@@ -66,7 +66,7 @@ export default function FAQ() {
                 }`}
               >
                 <div className="min-h-0 overflow-hidden">
-                  <p className="pb-5 text-sm leading-relaxed text-ink/65 sm:text-base">{item.a}</p>
+                  <p className="text-pretty pb-5 text-sm leading-relaxed text-ink/65 sm:text-base">{item.a}</p>
                 </div>
               </div>
             </div>
