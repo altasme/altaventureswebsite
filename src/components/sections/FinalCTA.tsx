@@ -10,10 +10,10 @@ export default function FinalCTA() {
   return (
     <Section tone="dark" className="text-center" sectionClassName="bg-grain">
       <Reveal className="mx-auto max-w-2xl">
-        <p className="text-base text-white/70">{FINAL_CTA.kicker}</p>
-        <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">{FINAL_CTA.headline}</h2>
-        <p className="mx-auto mt-4 max-w-sm text-lg text-white/70">{FINAL_CTA.sub}</p>
-        <p className="mx-auto mt-2 max-w-sm text-sm text-white/50">{FINAL_CTA.line}</p>
+        <p className="text-pretty text-base text-white/70">{FINAL_CTA.kicker}</p>
+        <h2 className="mt-2 text-balance text-3xl font-bold tracking-tight sm:text-4xl">{FINAL_CTA.headline}</h2>
+        <p className="mx-auto mt-4 max-w-sm text-pretty text-lg text-white/70">{FINAL_CTA.sub}</p>
+        <p className="mx-auto mt-2 max-w-sm text-pretty text-sm text-white/50">{FINAL_CTA.line}</p>
         <div className="mt-8 flex justify-center">
           <CTAButton
             label={FINAL_CTA.cta}

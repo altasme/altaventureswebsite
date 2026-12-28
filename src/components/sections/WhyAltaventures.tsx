@@ -12,7 +12,7 @@ export default function WhyAltaventures() {
         <h2 className="max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
           {WHY_ALTAVENTURES.headline}
         </h2>
-        <p className="mt-4 max-w-2xl text-base text-white/70">{WHY_ALTAVENTURES.sub}</p>
+        <p className="mt-4 max-w-2xl text-pretty text-base text-white/70">{WHY_ALTAVENTURES.sub}</p>
       </Reveal>
 
       <div className="mt-10 grid gap-8 sm:grid-cols-2">
@@ -24,8 +24,8 @@ export default function WhyAltaventures() {
                 <Icon className="h-4 w-4" aria-hidden="true" />
               </span>
               <div>
-                <h3 className="text-lg font-semibold">{point.title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-white/60">{point.copy}</p>
+                <h3 className="text-balance text-lg font-semibold">{point.title}</h3>
+                <p className="mt-1.5 text-pretty text-sm leading-relaxed text-white/60">{point.copy}</p>
               </div>
             </Reveal>
           );

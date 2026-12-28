@@ -28,9 +28,11 @@ function StatValue({ stat, animate }: { stat: Stat; animate: boolean }) {
   // needs a JS timer of its own. Only ever added once `animate` flips true
   // (the band is below the fold, counting is already gated on scroll-into-
   // view), so it can't fire on initial mount before anyone's scrolled down.
-  const popClass = animate
-    ? "motion-safe:animate-[statPop_0.5s_cubic-bezier(0.34,1.56,0.64,1)_1.4s_1_forwards]"
-    : "";
+  // Plain ease-out, not a springy overshoot curve: the statPop keyframe's
+  // own 1 -> 1.1 -> 1 scale already carries the "settle" motion, so a bouncy
+  // easing on top only doubled the effect and read as a cheap, templated
+  // micro-interaction rather than a considered one.
+  const popClass = animate ? "motion-safe:animate-[statPop_0.5s_ease-out_1.4s_1_forwards]" : "";
 
   if (stat.kind === "counter") {
     return (

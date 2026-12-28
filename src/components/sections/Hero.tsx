@@ -23,21 +23,21 @@ function HeroCopy({ compact = false }: { compact?: boolean }) {
   return (
     <div className="relative flex flex-col items-start text-left">
       <h1
-        className={`max-w-xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl motion-safe:opacity-0 motion-safe:animate-[heroStagger_0.9s_cubic-bezier(0.16,1,0.3,1)_0.05s_forwards] ${
+        className={`max-w-xl text-balance font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl motion-safe:opacity-0 motion-safe:animate-[heroStagger_0.9s_cubic-bezier(0.16,1,0.3,1)_0.05s_forwards] ${
           compact ? "text-3xl" : "text-4xl"
         }`}
       >
         {HERO.headline}
       </h1>
       <p
-        className={`max-w-xl text-white/90 motion-safe:opacity-0 motion-safe:animate-[heroStagger_0.9s_cubic-bezier(0.16,1,0.3,1)_0.2s_forwards] ${
+        className={`max-w-xl text-pretty text-white/90 motion-safe:opacity-0 motion-safe:animate-[heroStagger_0.9s_cubic-bezier(0.16,1,0.3,1)_0.2s_forwards] ${
           compact ? "mt-3 text-sm leading-snug" : "mt-6 text-lg"
         }`}
       >
         {HERO.sub}
       </p>
       {!compact && (
-        <p className="mt-3 max-w-xl text-sm text-white/70 motion-safe:opacity-0 motion-safe:animate-[heroStagger_0.9s_cubic-bezier(0.16,1,0.3,1)_0.32s_forwards]">
+        <p className="mt-3 max-w-xl text-pretty text-sm text-white/70 motion-safe:opacity-0 motion-safe:animate-[heroStagger_0.9s_cubic-bezier(0.16,1,0.3,1)_0.32s_forwards]">
           {HERO.line}
         </p>
       )}

@@ -16,7 +16,7 @@ export default function HowItWorks() {
       <div className="relative">
         <DecorativeShapes variant={2} />
         <Reveal>
-          <h2 className="max-w-2xl text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
+          <h2 className="max-w-2xl text-balance text-3xl font-bold tracking-tight text-brand-navy sm:text-4xl">
             {HOW_IT_WORKS.headline}
           </h2>
         </Reveal>
@@ -44,7 +44,7 @@ export default function HowItWorks() {
                       </span>
                     </div>
                     <h3 className="mt-3 text-lg font-semibold text-ink">{step.title}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-ink/60">{step.copy}</p>
+                    <p className="mt-1.5 text-pretty text-sm leading-relaxed text-ink/60">{step.copy}</p>
                   </div>
                 </Reveal>
               </li>
