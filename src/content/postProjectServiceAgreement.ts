@@ -12,12 +12,21 @@
 // Reuses the same WsaBlock/WsaSection shape already established by
 // content/wsa.ts / content/wsa-pro.ts, per this project's own convention,
 // rather than inventing a fourth document model.
+//
+// Section XVIII (Webmail Service Terms, Acceptable Use, and Resource
+// Allocation) added [2026-12-28] per the operator's exact supplied text,
+// reproduced verbatim with its 10 numbered sub-parts rendered as "sh"
+// sub-headings within the one Roman-numeral section, matching the
+// closing "Electronic Agreement and Acceptance" section's own
+// positioning -- the new section was inserted before it (renumbered
+// XVII -> XIX) so the document still ends on its acceptance clause.
 
 import { type WsaBlock, type WsaSection } from "./wsa";
 
 export type { WsaBlock, WsaSection };
 
 const p = (text: string): WsaBlock => ({ kind: "p", text });
+const sh = (text: string): WsaBlock => ({ kind: "sh", text });
 const ul = (items: string[]): WsaBlock => ({ kind: "ul", items });
 
 export const POST_PROJECT_SERVICE_AGREEMENT: {
@@ -261,7 +270,175 @@ export const POST_PROJECT_SERVICE_AGREEMENT: {
       ],
     },
     {
-      heading: "XVII. Electronic Agreement and Acceptance",
+      heading: "XVIII. Webmail Service Terms, Acceptable Use, and Resource Allocation",
+      blocks: [
+        sh("1. Nature and Intended Use of the Service"),
+        p(
+          'ALTAVENTURES provides a business email hosting and webmail service (the "Webmail Service") intended exclusively for legitimate, ordinary, human-to-human email correspondence and business communications.'
+        ),
+        p(
+          "The Webmail Service is designed for individual and team email conversations, including sending and receiving business inquiries, responding to customers, communicating with suppliers, coordinating with employees, and other genuine correspondence initiated or handled by people."
+        ),
+        p("The Webmail Service is NOT intended or authorized for:"),
+        ul([
+          "a. Bulk marketing, promotional, advertising, or mass email campaigns;",
+          "b. Newsletters, mailing lists, email blasts, or mass distribution of announcements;",
+          "c. Automated transactional or system-generated emails, including but not limited to one-time passwords (OTP), verification codes, password reset messages, automated receipts, order confirmations, account notifications, and similar system-triggered messages;",
+          "d. Automated email sequences, cold email outreach, lead generation campaigns, or unsolicited sales prospecting;",
+          "e. Domain warming, sender reputation manipulation, artificial engagement generation, or automated sending activities intended to establish or improve email deliverability;",
+          "f. Sending messages to purchased, scraped, harvested, or otherwise improperly obtained recipient lists;",
+          "g. Sending unsolicited, deceptive, misleading, fraudulent, or otherwise abusive communications; or",
+          "h. Any activity that may compromise email deliverability, sender reputation, infrastructure integrity, or the availability of services to other customers.",
+        ]),
+        p(
+          "Clients requiring marketing email, newsletter distribution, bulk email, or transactional/system-generated email capabilities must contact ALTAVENTURES to obtain a separate service specifically designed and authorized for those purposes."
+        ),
+
+        sh("2. User Access and Shared Mailbox Responsibility"),
+        p(
+          "The Webmail Service does not impose additional subscription charges solely based on the number of individuals authorized to access a client's mailbox through its connected administration panel, subject to the client's subscribed service plan and applicable security restrictions."
+        ),
+        p(
+          "Multiple authorized users may access the same mailbox through the client's administration panel. The Client acknowledges and agrees that any individual who has been granted valid access to the relevant administration panel and its Webmail functionality may be able to access the connected mailbox and its contents."
+        ),
+        p("The Client is solely responsible for:"),
+        ul([
+          "a. Managing the users and personnel who have access to its administration panel and connected email accounts;",
+          "b. Ensuring that mailbox access is granted only to authorized individuals;",
+          "c. Maintaining the confidentiality of login credentials and access information;",
+          "d. Promptly removing or revoking access for employees, contractors, representatives, or other individuals who are no longer authorized;",
+          "e. Implementing appropriate internal access controls and security practices; and",
+          "f. All activities performed through its mailbox by its authorized users or individuals who obtain access through the Client's systems.",
+        ]),
+        p(
+          "The Client acknowledges that shared mailbox access may allow authorized users to view, send, receive, modify, or delete email communications, depending on the permissions and functionality provided."
+        ),
+        p(
+          "ALTAVENTURES shall not be responsible for unauthorized disclosure, alteration, deletion, or misuse of mailbox contents resulting from the Client's internal user management, failure to revoke access, compromised credentials, or actions of individuals authorized by the Client, except to the extent directly caused by ALTAVENTURES' own breach of its obligations under applicable law or this Agreement."
+        ),
+
+        sh("3. Storage Allocation and Resource Consumption"),
+        p(
+          "ALTAVENTURES does not impose an arbitrary fixed limit on the number of messages or amount of storage a Client may require, provided that such usage remains within reasonable resource consumption levels and does not adversely affect the stability, performance, security, or availability of the Webmail Service."
+        ),
+        p(
+          "The Client acknowledges that email storage, attachments, message processing, search indexing, and other related activities consume infrastructure resources and may generate additional operating costs."
+        ),
+        p("Where the Client's storage consumption or overall resource utilization substantially exceeds the ordinary allocation associated with its subscribed service plan, ALTAVENTURES reserves the right to:"),
+        ul([
+          "a. Notify the Client of its current resource consumption;",
+          "b. Recommend an appropriate storage or service plan upgrade;",
+          "c. Propose reasonable additional charges based on the Client's actual or projected resource requirements; and",
+          "d. Implement reasonable resource management measures where necessary to protect service continuity and infrastructure stability.",
+        ]),
+        p(
+          "ALTAVENTURES shall endeavor to notify the Client before imposing additional recurring charges arising from increased resource consumption. Any proposed increase in subscription or service charges shall be communicated to the Client for acknowledgment and approval before implementation, except for charges already expressly authorized under the Client's existing subscription or applicable usage-based pricing terms."
+        ),
+        p(
+          "If the Client declines a proposed upgrade or additional charge and its continued resource consumption materially threatens service stability or exceeds the available infrastructure capacity, ALTAVENTURES may, upon reasonable notice where practicable, restrict further resource-intensive usage, require the Client to reduce consumption, or suspend the affected service as reasonably necessary."
+        ),
+
+        sh("4. Fair Use and Infrastructure Protection"),
+        p("The Client agrees to use the Webmail Service responsibly and in a manner consistent with its intended business email purpose."),
+        p("The Client shall not:"),
+        ul([
+          "a. Generate excessive or abnormal email traffic that is inconsistent with ordinary human-to-human correspondence;",
+          "b. Operate automated scripts, bots, bulk-sending software, or external applications to generate large volumes of outbound messages;",
+          "c. Use the Webmail Service as an SMTP relay, bulk email delivery platform, marketing automation system, or transactional email gateway;",
+          "d. Engage in practices that generate excessive bounced messages, spam complaints, recipient rejections, or other indicators of abusive sending behavior;",
+          "e. Attempt to circumvent sending restrictions, rate limits, security controls, or other infrastructure safeguards;",
+          "f. Use the Webmail Service to distribute malicious attachments, harmful files, phishing links, malware, ransomware, or other harmful content;",
+          "g. Impersonate another individual, organization, business, or domain, or engage in email spoofing, identity fraud, or deceptive sender practices;",
+          "h. Access, interfere with, probe, or attempt to compromise the accounts, mailboxes, systems, or data of other clients or third parties;",
+          "i. Use the Webmail Service for unlawful activities, harassment, fraud, threats, or other prohibited conduct; or",
+          "j. Engage in any activity that may expose ALTAVENTURES, its infrastructure, other clients, or third-party service providers to security risks, reputational damage, operational disruption, or regulatory liability.",
+        ]),
+        p(
+          "The Client acknowledges that email sending activity may be subject to technical restrictions, rate limits, filtering, reputation controls, and other safeguards that may be implemented or adjusted from time to time to maintain service integrity."
+        ),
+        p("No specific email delivery rate, sending volume, inbox placement, or uninterrupted sending capability is guaranteed."),
+
+        sh("5. Monitoring, Abuse Prevention, and Service Restrictions"),
+        p("ALTAVENTURES reserves the right to implement reasonable technical and operational safeguards to protect the Webmail Service, its infrastructure, and other customers."),
+        p(
+          "Such safeguards may include monitoring service utilization, identifying unusual sending patterns, detecting excessive bounce rates, investigating abuse reports, applying sending restrictions, temporarily disabling outbound email, restricting affected accounts, or suspending services where necessary."
+        ),
+        p(
+          "Where ALTAVENTURES reasonably believes that an account is being used for spam, phishing, malware distribution, unauthorized mass communication, compromised account activity, or any other prohibited purpose, ALTAVENTURES may immediately restrict or suspend the affected account or service without prior notice when necessary to prevent further harm, protect infrastructure, or comply with a third-party security requirement."
+        ),
+        p("Where reasonably practicable, ALTAVENTURES shall notify the Client of the restriction and provide information regarding the issue and any corrective action required."),
+        p(
+          "ALTAVENTURES may require the Client to cooperate with investigations, secure compromised accounts, change credentials, remove malicious content, or demonstrate that the prohibited activity has ceased before restoring service."
+        ),
+        p("Repeated violations, serious abuse, or failure to implement required corrective measures may result in permanent service termination."),
+
+        sh("6. Third-Party Infrastructure and Service Dependencies"),
+        p("The Client acknowledges that the Webmail Service relies on third-party infrastructure, networks, email delivery systems, and other external technologies to operate."),
+        p(
+          "Accordingly, the availability, functionality, sending capacity, receiving capacity, security requirements, and technical limitations of the Webmail Service may be affected by circumstances beyond ALTAVENTURES' direct control."
+        ),
+        p(
+          "ALTAVENTURES shall not be held responsible for service interruptions, email rejections, delivery delays, spam-folder placement, external filtering, third-party restrictions, or changes in technical requirements arising from external email providers, network operators, infrastructure providers, or other third-party systems, except to the extent caused by ALTAVENTURES' own breach of this Agreement or applicable law."
+        ),
+        p("ALTAVENTURES does not guarantee that every email sent will reach its intended recipient, appear in the recipient's inbox, or be delivered within a specific period."),
+
+        sh("7. Mailbox Content, Security, and Data Responsibility"),
+        p("The Client retains responsibility for the legality, accuracy, confidentiality, and appropriateness of all information transmitted, received, or stored through its email accounts."),
+        p(
+          "The Client is responsible for maintaining appropriate access controls, safeguarding credentials, and promptly reporting suspected unauthorized access, account compromise, or security incidents to ALTAVENTURES."
+        ),
+        p("The Client must not use the Webmail Service to store or transmit content that violates applicable laws, infringes third-party rights, or exposes the service to unnecessary security or legal risks."),
+        p(
+          "ALTAVENTURES shall implement reasonable measures to protect the Webmail Service and associated infrastructure. However, the Client acknowledges that no internet-based email service can guarantee absolute security, uninterrupted availability, or immunity from unauthorized access, data loss, cyberattacks, or technical failures."
+        ),
+        p("The Client is encouraged to maintain independent copies of important business communications and attachments where necessary."),
+
+        sh("8. Service Availability, Suspension, and Termination"),
+        p("ALTAVENTURES reserves the right to temporarily restrict, suspend, or terminate the Webmail Service, in whole or in part, in the following circumstances:"),
+        ul([
+          "a. Violation of these Webmail Service Terms or the general Service Agreement;",
+          "b. Non-payment, overdue subscription fees, or expiration of the subscribed service;",
+          "c. Suspected spam, abuse, fraudulent activity, or prohibited email usage;",
+          "d. Compromised credentials or suspected unauthorized account access;",
+          "e. Excessive resource consumption that materially affects service stability or availability;",
+          "f. Security threats, infrastructure incidents, or third-party service restrictions;",
+          "g. Legal or regulatory requirements; or",
+          "h. Circumstances where continued operation would reasonably expose ALTAVENTURES, its infrastructure, or other customers to material harm.",
+        ]),
+        p("Where the circumstances permit, ALTAVENTURES shall provide reasonable prior notice and an opportunity for the Client to address the issue."),
+        p(
+          "However, immediate restrictions or suspension may be implemented without prior notice where necessary to prevent abuse, protect infrastructure, address security incidents, or comply with applicable legal or third-party requirements."
+        ),
+        p(
+          "Termination or suspension shall not automatically entitle the Client to a refund of previously paid fees, particularly where such action results from the Client's violation of these Terms, subject to applicable consumer protection laws and other mandatory legal requirements."
+        ),
+
+        sh("9. Separate Services for Specialized Email Requirements"),
+        p("The Client acknowledges that the Webmail Service is intended for ordinary business correspondence and is not a substitute for specialized email delivery platforms."),
+        p("Clients requiring any of the following must obtain a separate service from ALTAVENTURES or another appropriate provider:"),
+        ul([
+          "Bulk email marketing and promotional campaigns;",
+          "Newsletters and mailing list distribution;",
+          "OTP and account verification messages;",
+          "Automated password resets and system notifications;",
+          "Order confirmations, receipts, and transactional notifications;",
+          "High-volume automated email sending;",
+          "Marketing automation and scheduled email sequences.",
+        ]),
+        p("ALTAVENTURES may offer or recommend separate services for these requirements, subject to availability, separate pricing, technical requirements, and applicable service terms."),
+
+        sh("10. Acknowledgment and Acceptance"),
+        p("By subscribing to, accessing, or using the Webmail Service, the Client confirms that it has read, understood, and agreed to comply with these Webmail Service Terms."),
+        p(
+          "The Client further acknowledges that violations may result in sending restrictions, temporary suspension, additional resource charges where properly authorized, or permanent termination of the affected service."
+        ),
+        p(
+          "These provisions shall be read together with the general ALTAVENTURES Service Agreement. In the event of a conflict, the provisions imposing the more specific requirements for Webmail usage shall govern matters relating to the Webmail Service, to the extent permitted by applicable law."
+        ),
+      ],
+    },
+    {
+      heading: "XIX. Electronic Agreement and Acceptance",
       blocks: [
         p(
           "The parties agree that this Agreement may be presented, accepted, and signed electronically. Each party consents to electronic signatures and records and agrees that an electronic signature or recorded electronic acceptance attributable to that party may evidence its intention to be bound, subject to applicable law. Electronic copies may be retained and treated as original records."
